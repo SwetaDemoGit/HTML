@@ -1,0 +1,13 @@
+body {
+    font-family: system-ui;
+    margin: 2rem;
+}
+
+h1 {
+    color: #3b82f6;
+}
+
+#btn {
+    padding: .5rem 1rem;
+    border-radius: 8px;
+}
